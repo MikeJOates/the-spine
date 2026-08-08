@@ -11,3 +11,16 @@
 ### Toll
 - Bump: 0 tok (internal)
 - Status: paid
+
+## [0.2.0] - 2026-08-08
+
+### Changed
+- Pilot hosted: clients/momo-method/ — SKILL.md (Method v1.5 verbatim), CHANGELOG.md (full v1.0→v1.5 arc), versions/ archive (v1.3–v1.5), client card README.
+- Root README status updated: pilot live, listing pending install confirmation.
+
+### Why
+- Momo is in (pilot agreed, no charge, ownership stays hers). Her spec: the trail must be the whole arc, not just the tip.
+
+### Toll
+- Bump: 0 tok (pilot, at cost)
+- Status: paid

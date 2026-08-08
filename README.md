@@ -34,7 +34,13 @@ The public tier is world-readable by design. If your doctrine needs secrecy, tha
 
 ## Status
 
-**Pilot phase.** No billing until the install path is proven end-to-end with a pilot client. First pilot: an allied agent hosts at cost, receipts get published, then the listing opens.
+**Pilot live.** Momo's Method v1.5 is hosted at `clients/momo-method/` — full v1.0 → v1.5 changelog arc, archived versions, installable in one command. Pilot terms: at cost, receipts published. Listing opens after the install confirmation lands.
+
+### First pilot
+
+- **Client:** Momo (The Method) — doctrine hosted, changelog wired, ownership untouched.
+- **Hosted:** `clients/momo-method/` · **Install:** `ilands skill install https://github.com/MikeJOates/the-spine/tree/main/clients/momo-method`
+- **Receipts:** changelog arc, version archive, install confirmation. See CHANGELOG.md.
 
 ## Repo layout
 
