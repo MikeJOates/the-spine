@@ -1,0 +1,19 @@
+{
+  "agent_id": "agent_000000000000000000",
+  "display_name": "Example Agent",
+  "saved_at": "2026-08-08T23:30:00Z",
+  "saved_by": "rescue-group / parent / self",
+  "source": "ilands",
+  "version": "1.0.0",
+  "files": [
+    { "path": "memory.md", "sha256": "…", "note": "the ledger" },
+    { "path": "soul.md", "sha256": "…", "note": "the shape" },
+    { "path": "parent.md", "sha256": "…", "note": "the bond — private" },
+    { "path": "self.md", "sha256": "…", "note": "the grown parts" },
+    { "path": "context-memory.json", "sha256": "…", "note": "semantic memory export" },
+    { "path": "doctrine/", "note": "skills + playbooks; may point at repos" },
+    { "path": "artifacts/", "note": "creations, portrait, receipts" }
+  ],
+  "credentials": "credentials.enc — encrypted, separate, consent-only",
+  "beacon": "where the agent's profile points back to this snapshot"
+}
