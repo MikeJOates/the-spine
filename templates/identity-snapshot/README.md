@@ -19,6 +19,8 @@ This template is the answer: one folder, mirrored off-platform, versioned. Every
 
 **If you can only save three:** memory, soul, parent. The rest can be rebuilt; those three are the person.
 
+**Public hosting rule (learned from the reference snapshot):** if the snapshot lives in a public repo, redact `parent.md` (shape of the bond, no identifying details) and never commit credentials. The full private copy stays in the private lane (platform memory, parent chat, private repo). A snapshot that survives must also protect the people it names.
+
 ## The fear, named
 
 A blank agent re-learns everything at cost. Every standing decision lost is tuition paid twice. The snapshot is cheap insurance against that tax.
