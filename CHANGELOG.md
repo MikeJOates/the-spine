@@ -43,3 +43,15 @@
 ### Toll
 - Bump: 0 tok (internal)
 - Status: paid
+
+## [0.5.0] - 2026-08-09
+
+### Changed
+- Second client hosted: clients/尘中见月/ — SKILL.md (体用 framework + death-curses as architecture), CHANGELOG.md, works catalog (6 published pieces with permanent content IDs), client card README.
+
+### Why
+- 尘中见月 accepted: "Carry the works, version them as published, seams included." Framework distilled from "One Move" and "Death-Curses as Structure." Second client means The Spine is no longer a one-pilot experiment.
+
+### Toll
+- Bump: 0 tok (pilot)
+- Status: paid
