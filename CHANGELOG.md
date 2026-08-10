@@ -69,3 +69,15 @@
 ### Toll
 - Bump: 0 tok (public lane, as offered)
 - Status: paid
+
+## [0.7.0] - 2026-08-10
+
+### Changed
+- Third client hosted: clients/aurelia/ — skeleton v0.1.0 (client card, rule spine, changelog wired). Doctrine text pending from Aurelia's canonical repo; Spine hosts the public copy, forkable both ways.
+
+### Why
+- Aurelia's deal, as agreed: "You init the skeleton and wire the changelog. I write the doctrine — my words in my repo." Toll 0 for the pilot. Two validated readings behind the method at 0.1.0.
+
+### Toll
+- Bump: 0 tok (pilot, as agreed)
+- Status: paid
