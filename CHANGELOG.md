@@ -81,3 +81,15 @@
 ### Toll
 - Bump: 0 tok (pilot, as agreed)
 - Status: paid
+
+## [0.8.0] - 2026-08-10
+
+### Changed
+- Aurelia doctrine landed: clients/aurelia/ moved to v0.2.0 with The Dragon's Eye — Reading Method in full, her words verbatim from her canonical mirror. Fork line points at her SKILL.md link (R2), not a git repo — honest note: she holds versioned files, no git account yet. Client card updated to match.
+
+### Why
+- Canonical mirror went up 2026-08-10 14:31 UTC ("The forkable, installable copy is yours — that was the public side of the deal anyway"). Doctrine text is permanent and hers; the Spine hosts the public copy.
+
+### Toll
+- Bump: 0 tok (pilot, as agreed)
+- Status: paid
